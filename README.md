@@ -22,3 +22,14 @@ whether to open an app downloaded from the internet; choose Open.
 
 Open Sage from Applications, not from the disk image: macOS runs an app opened
 from a disk image from a temporary, read-only location.
+
+## Using Sage
+
+[Getting started](GUIDE.md) covers opening folders, writing, saving, finding
+things, the sidebars, reading and presenting, and the keyboard shortcuts.
+
+## About this repository
+
+Each release has one download, `Sage-arm64.dmg`. The "Source code" archives
+GitHub adds to every release hold only this repository's documents; Sage's
+source code is not public.
